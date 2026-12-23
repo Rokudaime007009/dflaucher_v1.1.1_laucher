@@ -159,8 +159,8 @@
       "name": "DOORBELL DEADLINE",
       "visibility": "public",
       "repo": "Rokudaime007009/doorbelldeadline_v1.0.1_game",
-      "version": "1.0.3",
-      "releaseTag": "v1.0.3",
+      "version": "1.0.4",
+      "releaseTag": "v1.0.4",
       "versionHint": "v1.0.3",
       "platforms": [
         "pc",
@@ -204,6 +204,11 @@
       "androidActivity": "com.douglas.doorbelldeadline.MainActivity",
       "icon": "https://raw.githubusercontent.com/Rokudaime007009/doorbelldeadline_v1.0.1_game/main/icon.png",
       "changelog": [
+        {
+          "version": "1.0.4",
+          "date": "2026-12-23",
+          "notes": "Caixa do código no meio do caminho até o teclado, código de 4 dígitos enviado automaticamente, desempenho otimizado no celular, PC abrindo em tela cheia e botão Sair no menu com telinha de agradecimento."
+        },
         {
           "version": "1.0.3",
           "date": "2026-12-23",
