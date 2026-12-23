@@ -5,9 +5,9 @@
       "name": "My Little Plant Shop",
       "visibility": "public",
       "repo": "Rokudaime007009/mylittleplantshop_v1.7.1_game",
-      "version": "1.7.6",
-      "releaseTag": "v1.7.6",
-      "versionHint": "v1.7.6",
+      "version": "1.7.7",
+      "releaseTag": "v1.7.7",
+      "versionHint": "v1.7.7",
       "platforms": [
         "pc",
         "android"
