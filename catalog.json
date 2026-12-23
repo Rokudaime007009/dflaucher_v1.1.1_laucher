@@ -159,9 +159,9 @@
       "name": "DOORBELL DEADLINE",
       "visibility": "public",
       "repo": "Rokudaime007009/doorbelldeadline_v1.0.1_game",
-      "version": "1.0.5",
-      "releaseTag": "v1.0.5",
-      "versionHint": "v1.0.5",
+      "version": "1.0.6",
+      "releaseTag": "v1.0.6",
+      "versionHint": "v1.0.6",
       "platforms": [
         "pc",
         "android"
@@ -204,6 +204,11 @@
       "androidActivity": "com.douglas.doorbelldeadline.MainActivity",
       "icon": "https://raw.githubusercontent.com/Rokudaime007009/doorbelldeadline_v1.0.1_game/main/icon.png",
       "changelog": [
+        {
+          "version": "1.0.6",
+          "date": "2026-12-23",
+          "notes": "- No celular, joystick maior e mais transparente: tocar em qualquer lugar da metade esquerda da tela faz o joystick aparecer ali e controlar dali.\n- Zona invisível de ação na parte inferior direita, só com o escrito “AÇÃO” bem translúcido; tocar e segurar em qualquer lugar da zona faz a ação, inclusive andando ao mesmo tempo."
+        },
         {
           "version": "1.0.5",
           "date": "2026-12-23",
