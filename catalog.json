@@ -159,9 +159,9 @@
       "name": "DOORBELL DEADLINE",
       "visibility": "public",
       "repo": "Rokudaime007009/doorbelldeadline_v1.0.1_game",
-      "version": "1.0.1",
-      "releaseTag": "v1.0.1",
-      "versionHint": "v1.0.1",
+      "version": "1.0.2",
+      "releaseTag": "v1.0.2",
+      "versionHint": "v1.0.2",
       "platforms": [
         "pc",
         "android"
@@ -204,6 +204,11 @@
       "androidActivity": "com.douglas.doorbelldeadline.MainActivity",
       "icon": "https://raw.githubusercontent.com/Rokudaime007009/doorbelldeadline_v1.0.1_game/main/icon.png",
       "changelog": [
+        {
+          "version": "1.0.2",
+          "date": "2026-12-23",
+          "notes": "- Menu em grade fixa 1080×720 sem scroll, só nome e ícone, sem tutorial de comandos.\n- PC sem xzinho/pausa (Esc pausa) e minimapa maior; celular com tarefas bem menores e timer centralizado.\n- Configurações em abas Controles, Tela e Som no menu e no pause.\n- Pause congela o jogo e o timer, sem oscilar.\n- Rua liberada até a faixa do meio, sem parede invisível em L.\n- Personagem escolhido (Ale ou Dou) é o controlado, com braços visíveis; caminhada refeita.\n- Posição do outro jogador atualiza bem mais rápido."
+        },
         {
           "version": "1.0.1",
           "date": "2026-12-23",
