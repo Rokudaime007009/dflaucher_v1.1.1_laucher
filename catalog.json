@@ -207,7 +207,7 @@
         {
           "version": "1.0.3",
           "date": "2026-12-23",
-          "notes": "- Mão e braços invisíveis em primeira pessoa; os outros jogadores veem seu personagem normalmente.\n- Segundo jogador sempre com o personagem que sobrou (anfitrião Dou, segundo Ale — e vice-versa).\n- Menu de pausa inteiro dentro da tela, sem corte e sem scroll, no PC e no celular.\n- Jogo em 16:9 (1280×720) no PC e no celular.\n- Filtro de pixel travado no médio; opção removida das configurações.\n- Anfitrião sair derruba a sala; segundo jogador sair encerra a partida e a sala volta ao menu com o código."
+          "notes": "- Mão e braços invisíveis em primeira pessoa; os outros jogadores veem seu personagem normalmente.\n- Segundo jogador sempre com o personagem que sobrou (anfitrião Dou, segundo Ale — e vice-versa).\n- Menu de pausa inteiro dentro da tela, sem corte e sem scroll, no PC e no celular.\n- Jogo em 16:9 (1280×720) no PC e no celular.\n- Filtro de pixel travado no médio; opção removida das configurações.\n- Anfitrião sair derruba a sala; segundo jogador sair encerra a partida e a sala volta ao menu com o código.\n- Servidor, posição, animações e ações otimizados sem plano pago (estado parcial no polling e extrapolação pelo ping).\n- No celular, teclado próprio do jogo para o código da sala e para o nome: QWERTY com números em cima e Enter, caixa sobe para cima da tela.\n- No celular, sem opção de tela cheia nem de resolução (travada na tela do celular); aba Tela só no PC."
         },
         {
           "version": "1.0.2",
