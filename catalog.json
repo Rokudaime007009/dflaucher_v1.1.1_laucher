@@ -5,9 +5,9 @@
       "name": "My Little Plant Shop",
       "visibility": "public",
       "repo": "Rokudaime007009/mylittleplantshop_v1.7.1_game",
-      "version": "1.7.7",
-      "releaseTag": "v1.7.7",
-      "versionHint": "v1.7.7",
+      "version": "1.7.8",
+      "releaseTag": "v1.7.8",
+      "versionHint": "v1.7.8",
       "platforms": [
         "pc",
         "android"
@@ -92,14 +92,14 @@
     }
   ],
   "launcher": {
-    "version": "1.1.7",
-    "revision": 14,
-    "tag": "v1.1.7",
-    "apk": "https://github.com/Rokudaime007009/dflaucher_v1.1.1_laucher/releases/download/v1.1.7/delyxar-1.1.7.apk",
-    "apkSha256": "42e2ceb3943408f67e6521cc9f96d558d875aeb18712fa2c43599e56ee7e0527",
-    "apkSize": 5307485,
-    "exe": "https://github.com/Rokudaime007009/dflaucher_v1.1.1_laucher/releases/download/v1.1.7/Delyxar-Instalador.exe",
-    "exeSha256": "6b780d0968842f7f4f771a8286db8c7f6be8e326e60997f39dabf80d055ec5e0",
-    "exeSize": 105743289
+    "version": "1.1.8",
+    "revision": 15,
+    "tag": "v1.1.8",
+    "apk": "https://github.com/Rokudaime007009/dflaucher_v1.1.1_laucher/releases/download/v1.1.8/delyxar-1.1.8.apk",
+    "apkSha256": "6c02acaa7eb9b694938c026fafc9c07835879b3185eb1aa9373aab9fa9b7f215",
+    "apkSize": 3763125,
+    "exe": "https://github.com/Rokudaime007009/dflaucher_v1.1.1_laucher/releases/download/v1.1.8/Delyxar-Instalador.exe",
+    "exeSha256": "cbce33ca52b784bbff316eb7e0ac8f8b4fe9e2c3ec81acc373b8ef33fbc710b4",
+    "exeSize": 104206238
   }
 }
