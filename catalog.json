@@ -159,9 +159,9 @@
       "name": "DOORBELL DEADLINE",
       "visibility": "public",
       "repo": "Rokudaime007009/doorbelldeadline_v1.0.1_game",
-      "version": "1.0.4",
-      "releaseTag": "v1.0.4",
-      "versionHint": "v1.0.4",
+      "version": "1.0.5",
+      "releaseTag": "v1.0.5",
+      "versionHint": "v1.0.5",
       "platforms": [
         "pc",
         "android"
@@ -204,6 +204,11 @@
       "androidActivity": "com.douglas.doorbelldeadline.MainActivity",
       "icon": "https://raw.githubusercontent.com/Rokudaime007009/doorbelldeadline_v1.0.1_game/main/icon.png",
       "changelog": [
+        {
+          "version": "1.0.5",
+          "date": "2026-12-23",
+          "notes": "- Botão Sair logo abaixo de \"Jogar sozinho agora\", com o mesmo espaçamento entre \"Criar sala com amigos\" e \"Jogar sozinho agora\", no PC e no celular."
+        },
         {
           "version": "1.0.4",
           "date": "2026-12-23",
