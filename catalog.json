@@ -153,6 +153,63 @@
           "notes": "- Recargas da AK e da pistola animadas estilo CS, com modelos exatos.\n- Só PC (invisível no Android).\n- Única release publicada no repo; não há 1.0.0/1.0.1 públicas para listar."
         }
       ]
+    },
+    {
+      "id": "doorbell-deadline",
+      "name": "DOORBELL DEADLINE",
+      "visibility": "public",
+      "repo": "Rokudaime007009/doorbelldeadline_v1.0.1_game",
+      "version": "1.0.1",
+      "releaseTag": "v1.0.1",
+      "versionHint": "v1.0.1",
+      "platforms": [
+        "pc",
+        "android"
+      ],
+      "description": "A campainha vai tocar em 3 minutos — e a casa está um caos! Em DOORBELL DEADLINE, jogue sozinho ou em dupla online correndo em primeira pessoa pela casa de Ale e Dou: arrumem camas, lavem a louça, guardem as compras da picape e deem conta das tarefas marcadas antes que a visita chegue. Cada bagunça arrumada muda a casa de verdade, cozinhar gera louça nova e ninguém vence sozinho: dividam os cômodos, sigam as setas e conquistem as 3 estrelas. Crie uma sala, passe o código para a dupla (ou jogue sozinho para treinar) e corra — o relógio não espera!",
+      "screenshots": [
+        "https://raw.githubusercontent.com/Rokudaime007009/doorbelldeadline_v1.0.1_game/main/screenshots/doorbell-deadline-1.jpg",
+        "https://raw.githubusercontent.com/Rokudaime007009/doorbelldeadline_v1.0.1_game/main/screenshots/doorbell-deadline-2.jpg",
+        "https://raw.githubusercontent.com/Rokudaime007009/doorbelldeadline_v1.0.1_game/main/screenshots/doorbell-deadline-3.jpg",
+        "https://raw.githubusercontent.com/Rokudaime007009/doorbelldeadline_v1.0.1_game/main/screenshots/doorbell-deadline-4.jpg"
+      ],
+      "tags": [
+        "Cooperativo",
+        "Multiplayer",
+        "Party game",
+        "Primeira pessoa",
+        "Contra o relógio",
+        "Casa 3D",
+        "Tarefas domésticas",
+        "Casual"
+      ],
+      "price": 0,
+      "releaseDate": "2026-12-23",
+      "developer": "Douglas Félix",
+      "publisher": "Delyxar",
+      "languages": [
+        "Português (Brasil)"
+      ],
+      "systemRequirements": {
+        "os": "Windows 10 64-bit ou superior",
+        "processor": "Intel Core i3 / AMD equivalente ou superior",
+        "memory": "4 GB de RAM",
+        "graphics": "Placa de vídeo com suporte a WebGL / DirectX 11",
+        "storage": "1 GB de espaço livre"
+      },
+      "pcAsset": "payload-pc\\.part\\d+\\.bin$",
+      "pcExe": "DOORBELL DEADLINE.exe",
+      "androidAsset": "payload-android\\.part\\d+\\.bin$",
+      "androidPackage": "com.douglas.doorbelldeadline",
+      "androidActivity": "com.douglas.doorbelldeadline.MainActivity",
+      "icon": "https://raw.githubusercontent.com/Rokudaime007009/doorbelldeadline_v1.0.1_game/main/icon.png",
+      "changelog": [
+        {
+          "version": "1.0.1",
+          "date": "2026-12-23",
+          "notes": "- Lançamento do DOORBELL DEADLINE no Delyxar, para PC e celular com crossplay.\n- Cooperativo de 1 a 2 jogadores: salas por código, solo e rede local no PC sem internet.\n- Arrumem a casa contra o relógio e conquistem as 3 estrelas."
+        }
+      ]
     }
   ],
   "launcher": {
