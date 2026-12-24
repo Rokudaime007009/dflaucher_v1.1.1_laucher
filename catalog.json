@@ -126,13 +126,13 @@
       "name": "TIDELINE — Porto Norte",
       "visibility": "public",
       "repo": "Rokudaime007009/tideline_v0.7.0_game",
-      "version": "0.7.0",
-      "releaseTag": "v0.7.0",
-      "versionHint": "v0.7.0",
+      "version": "0.8.0",
+      "releaseTag": "v0.8.0",
+      "versionHint": "v0.8.0",
       "platforms": [
         "pc"
       ],
-      "description": "FPS tático 5 contra 5 no Porto Norte. Escolha CT ou TR, compre seu equipamento, plante ou desarme a C4 nos bombsites A e B e vença 13 rodadas contra bots, com economia, loja de armas, granadas, troca de lados e treino livre. Você + 4 aliados contra 5 adversários do computador — não é multiplayer online. Somente PC.",
+      "description": "FPS tático 5 contra 5 no Porto Norte. O lado (CT ou TR) é sorteado ao iniciar a partida: compre seu equipamento, plante ou desarme a C4 nos bombsites A e B e vença 13 rodadas contra bots, com economia, loja de armas, granadas, troca de lados e treino livre. Você + 4 aliados contra 5 adversários do computador — não é multiplayer online. Somente PC.",
       "media": [
         {
           "poster": "https://raw.githubusercontent.com/Rokudaime007009/tideline_v0.7.0_game/main/tideline-video-poster.jpg",
@@ -140,7 +140,15 @@
           "type": "video"
         },
         {
-          "src": "https://raw.githubusercontent.com/Rokudaime007009/tideline_v0.7.0_game/main/tideline-menu.jpg",
+          "src": "https://raw.githubusercontent.com/Rokudaime007009/tideline_v0.7.0_game/main/tideline-01-x1-porto-norte.jpg",
+          "type": "image"
+        },
+        {
+          "src": "https://raw.githubusercontent.com/Rokudaime007009/tideline_v0.7.0_game/main/tideline-02-pov-porto-norte.jpg",
+          "type": "image"
+        },
+        {
+          "src": "https://raw.githubusercontent.com/Rokudaime007009/tideline_v0.7.0_game/main/tideline-03-menu-titulo-porto-norte.jpg",
           "type": "image"
         },
         {
@@ -148,7 +156,7 @@
           "type": "image"
         },
         {
-          "src": "https://raw.githubusercontent.com/Rokudaime007009/tideline_v0.7.0_game/main/tideline-mapa-personagem.jpg",
+          "src": "https://raw.githubusercontent.com/Rokudaime007009/tideline_v0.7.0_game/main/tideline-05-mapa-personagem-porto-norte.jpg",
           "type": "image"
         }
       ],
@@ -157,9 +165,11 @@
       ],
       "videoPoster": "https://raw.githubusercontent.com/Rokudaime007009/tideline_v0.7.0_game/main/tideline-video-poster.jpg",
       "screenshots": [
-        "https://raw.githubusercontent.com/Rokudaime007009/tideline_v0.7.0_game/main/tideline-menu.jpg",
+        "https://raw.githubusercontent.com/Rokudaime007009/tideline_v0.7.0_game/main/tideline-01-x1-porto-norte.jpg",
+        "https://raw.githubusercontent.com/Rokudaime007009/tideline_v0.7.0_game/main/tideline-02-pov-porto-norte.jpg",
+        "https://raw.githubusercontent.com/Rokudaime007009/tideline_v0.7.0_game/main/tideline-03-menu-titulo-porto-norte.jpg",
         "https://raw.githubusercontent.com/Rokudaime007009/tideline_v0.7.0_game/main/tideline-arma.jpg",
-        "https://raw.githubusercontent.com/Rokudaime007009/tideline_v0.7.0_game/main/tideline-mapa-personagem.jpg"
+        "https://raw.githubusercontent.com/Rokudaime007009/tideline_v0.7.0_game/main/tideline-05-mapa-personagem-porto-norte.jpg"
       ],
       "tags": [
         "FPS",
@@ -182,12 +192,17 @@
         "memory": "4 GB de RAM",
         "os": "Windows 10 64-bit ou superior",
         "processor": "Processador 64-bit",
-        "storage": "~500 MB livres em disco (download ~160 MB; instalado ~409 MB)"
+        "storage": "~500 MB livres em disco (download ~161 MB; instalado ~409 MB)"
       },
       "pcAsset": "payload-pc\\.part\\d+\\.bin$",
       "pcExe": "TIDELINE.exe",
       "icon": "https://raw.githubusercontent.com/Rokudaime007009/tideline_v0.7.0_game/main/icon.png",
       "changelog": [
+        {
+          "date": "2026-12-24",
+          "notes": "- Lista completa estilo CS offline: modos, regras, economia, loja, granadas (flash, smoke, molotov/incendiária, decoy, HE), C4, rádio/vozes, chat/radar, configurações e binds.\n- Menu novo com câmera animada e ícone novo (TR x CT no bombsite A).\n- Lado CT/TR sorteado ao iniciar a partida, sem escolher no menu.\n- Flashbang e decoy saem da mão arremessados; braços e armas com cor correta.\n- Jogo só de PC, sem botões de celular.",
+          "version": "0.8.0"
+        },
         {
           "date": "2026-12-24",
           "notes": "- Estreia no Delyxar, só para PC, substituindo o FPS DF.\n- FPS tático 5x5 CT vs TR contra bots no Porto Norte: economia, loja, granadas, bombsites A e B, troca de lados e treino livre. Não é multiplayer online.\n- Flashbang e decoy saem da mão arremessados; a flash apaga a tela de branco com apito, e quem é flechado tapa o rosto enquanto o efeito sai.\n- C4 com explosão gigante e tremida de tela; escadas amarelas subíveis; inventário cai no chão ao morrer e troca de rifle é manual mirando e apertando E.\n- Menu de armas à direita que some sozinho (CT sem botão de C4) e menu de controles para trocar qualquer bind.",
