@@ -131,9 +131,9 @@
       "name": "TIDELINE — Porto Norte",
       "visibility": "public",
       "repo": "Rokudaime007009/tideline_v0.7.0_game",
-      "version": "0.8.0",
-      "releaseTag": "v0.8.0",
-      "versionHint": "v0.8.0",
+      "version": "0.8.1",
+      "releaseTag": "v0.8.1",
+      "versionHint": "v0.8.1",
       "platforms": [
         "pc"
       ],
@@ -203,6 +203,11 @@
       "pcExe": "TIDELINE.exe",
       "icon": "https://raw.githubusercontent.com/Rokudaime007009/tideline_v0.7.0_game/main/icon.png",
       "changelog": [
+        {
+          "date": "2026-12-24",
+          "notes": "- Modo de exibição em Configurações → Vídeo: janela sem bordas (novo padrão, tela cheia sem moldura, Alt+Tab livre), tela cheia exclusiva e janela 1280×720 com barrinha para arrastar, minimizar e fechar.\n- A escolha fica salva e é aplicada ao abrir o jogo; pelo console, display_mode borderless|fullscreen|windowed troca na hora.",
+          "version": "0.8.1"
+        },
         {
           "date": "2026-12-24",
           "notes": "- Lista completa estilo CS offline: modos, regras, economia, loja, granadas (flash, smoke, molotov/incendiária, decoy, HE), C4, rádio/vozes, chat/radar, configurações e binds.\n- Menu novo com câmera animada e ícone novo (TR x CT no bombsite A).\n- Lado CT/TR sorteado ao iniciar a partida, sem escolher no menu.\n- Flashbang e decoy saem da mão arremessados; braços e armas com cor correta.\n- Jogo só de PC, sem botões de celular.",
