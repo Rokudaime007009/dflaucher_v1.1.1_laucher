@@ -325,16 +325,16 @@
   ],
   "launcher": {
     "version": "1.3.6",
-    "revision": 32,
+    "revision": 33,
     "tag": "v1.3.6",
     "apk": "https://github.com/Rokudaime007009/dflaucher_v1.1.1_laucher/releases/download/v1.3.6/delyxar-1.3.6.apk",
-    "apkSha256": "efa56f70531e6dea268ff91eeb342959d9d76ab15ac85b5cd2f62774cfc10725",
+    "apkSha256": "8662ee38d3940ad9935dc7eb9d856a1dd47c403a10478b388ad1998abd571c1e",
     "apkSize": 3812277,
     "exe": "https://github.com/Rokudaime007009/dflaucher_v1.1.1_laucher/releases/download/v1.3.1/Delyxar-Instalador.exe",
     "exeSha256": "58419f179977d6ca76dc2bbca2735422146887dd23208cea1d9aa6a5258ed079",
     "exeSize": 104524872,
     "update": "https://github.com/Rokudaime007009/dflaucher_v1.1.1_laucher/releases/download/v1.3.6/delyxar-update.zip",
-    "updateSha256": "fe50aca0b26a90e407445091f2bffe62b402ba174faa53d7c76c72c070acc95d",
-    "updateSize": 3356053
+    "updateSha256": "6e6e6f971c106cbabd7ea2f7b3d2b3a9f606d6fb097551e98e934fec804ec757",
+    "updateSize": 3356176
   }
 }
