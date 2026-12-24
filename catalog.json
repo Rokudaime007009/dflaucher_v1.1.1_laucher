@@ -131,9 +131,9 @@
       "name": "TIDELINE — Porto Norte",
       "visibility": "public",
       "repo": "Rokudaime007009/tideline_v0.7.0_game",
-      "version": "0.8.1",
-      "releaseTag": "v0.8.1",
-      "versionHint": "v0.8.1",
+      "version": "1.0.0",
+      "releaseTag": "v1.0.0",
+      "versionHint": "v1.0.0",
       "platforms": [
         "pc"
       ],
@@ -203,6 +203,11 @@
       "pcExe": "TIDELINE.exe",
       "icon": "https://raw.githubusercontent.com/Rokudaime007009/tideline_v0.7.0_game/main/icon.png",
       "changelog": [
+        {
+          "version": "1.0.0",
+          "date": "2026-12-24",
+          "notes": "- Arsenal completo: todas as armas (pistolas, SMGs, rifles, snipers, escopetas, metralhadoras, Zeus x27, faca, granadas e C4), com modelos, sons e animações próprios.\n- Economia completa e menu de compra novo, com a cara do TIDELINE.\n- Bots refeitos: lutam em vez de fugir, com percepção, tática e dificuldade mais justas.\n- Menu inicial novo: modos lado a lado (Partida 5x5, Treino livre, Wingman 2x2, Casual 8x8, Deathmatch), créditos e música nova do menu.\n- Pause e Configurações reorganizados: aba Teclado e Mouse com todas as teclas configuráveis.\n- Personagens com passada alternada (pernas em contrafase) e pulo ajustado.\n- Jumpthrow em todas as granadas, limite de FPS configurável e contador de FPS no canto da tela.\n- Removidos os modos Retakes, Refém e Arms Race."
+        },
         {
           "date": "2026-12-24",
           "notes": "- Modo de exibição em Configurações → Vídeo: janela sem bordas (novo padrão, tela cheia sem moldura, Alt+Tab livre), tela cheia exclusiva e janela 1280×720 com barrinha para arrastar, minimizar e fechar.\n- A escolha fica salva e é aplicada ao abrir o jogo; pelo console, display_mode borderless|fullscreen|windowed troca na hora.",
