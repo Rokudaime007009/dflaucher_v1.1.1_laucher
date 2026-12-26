@@ -326,6 +326,158 @@
           "notes": "- Lançamento do DOORBELL DEADLINE no Delyxar, para PC e celular com crossplay.\n- Cooperativo de 1 a 2 jogadores: salas por código, solo e rede local no PC sem internet.\n- Arrumem a casa contra o relógio e conquistem as 3 estrelas."
         }
       ]
+    },
+    {
+      "id": "doce-da-esquina",
+      "name": "Doce da Esquina",
+      "visibility": "public",
+      "status": "coming-soon",
+      "repo": "Rokudaime007009/docedaesquina_v0.1.0_game",
+      "version": "0.1.0",
+      "platforms": [
+        "pc",
+        "android"
+      ],
+      "description": "Lancheria e doceria cooperativa para uma a quatro pessoas.\n\nO misto está na chapa, o brigadeiro precisa de granulado e tem cliente esperando na segunda mesa. Quem vai levar a bandeja?\n\nDivida a cozinha com amigos ou cuide de tudo no seu ritmo. Prepare lanches, doces e bebidas, descubra os favoritos dos fregueses e invista o caixa do dia em decoração e ajudantes. Com a loja conhecida no bairro, aceite pedidos para viagem e organize festas no quintal.",
+      "media": [
+        {
+          "type": "video",
+          "src": "https://raw.githubusercontent.com/Rokudaime007009/docedaesquina_v0.1.0_game/main/doce-da-esquina-video.mp4",
+          "poster": "https://raw.githubusercontent.com/Rokudaime007009/docedaesquina_v0.1.0_game/main/capa.jpg"
+        },
+        {
+          "type": "image",
+          "src": "https://raw.githubusercontent.com/Rokudaime007009/docedaesquina_v0.1.0_game/main/screenshots/doce-da-esquina-1.png"
+        },
+        {
+          "type": "image",
+          "src": "https://raw.githubusercontent.com/Rokudaime007009/docedaesquina_v0.1.0_game/main/screenshots/doce-da-esquina-2.png"
+        },
+        {
+          "type": "image",
+          "src": "https://raw.githubusercontent.com/Rokudaime007009/docedaesquina_v0.1.0_game/main/screenshots/doce-da-esquina-3.png"
+        },
+        {
+          "type": "image",
+          "src": "https://raw.githubusercontent.com/Rokudaime007009/docedaesquina_v0.1.0_game/main/screenshots/doce-da-esquina-4.png"
+        },
+        {
+          "type": "image",
+          "src": "https://raw.githubusercontent.com/Rokudaime007009/docedaesquina_v0.1.0_game/main/screenshots/doce-da-esquina-5.png"
+        },
+        {
+          "type": "image",
+          "src": "https://raw.githubusercontent.com/Rokudaime007009/docedaesquina_v0.1.0_game/main/screenshots/doce-da-esquina-6.png"
+        }
+      ],
+      "videos": [
+        "https://raw.githubusercontent.com/Rokudaime007009/docedaesquina_v0.1.0_game/main/doce-da-esquina-video.mp4"
+      ],
+      "videoPoster": "https://raw.githubusercontent.com/Rokudaime007009/docedaesquina_v0.1.0_game/main/capa.jpg",
+      "screenshots": [
+        "https://raw.githubusercontent.com/Rokudaime007009/docedaesquina_v0.1.0_game/main/screenshots/doce-da-esquina-1.png",
+        "https://raw.githubusercontent.com/Rokudaime007009/docedaesquina_v0.1.0_game/main/screenshots/doce-da-esquina-2.png",
+        "https://raw.githubusercontent.com/Rokudaime007009/docedaesquina_v0.1.0_game/main/screenshots/doce-da-esquina-3.png",
+        "https://raw.githubusercontent.com/Rokudaime007009/docedaesquina_v0.1.0_game/main/screenshots/doce-da-esquina-4.png",
+        "https://raw.githubusercontent.com/Rokudaime007009/docedaesquina_v0.1.0_game/main/screenshots/doce-da-esquina-5.png",
+        "https://raw.githubusercontent.com/Rokudaime007009/docedaesquina_v0.1.0_game/main/screenshots/doce-da-esquina-6.png"
+      ],
+      "tags": [
+        "Cooperativo",
+        "Multiplayer",
+        "Culinária",
+        "Gerenciamento",
+        "Aconchegante"
+      ],
+      "price": 0,
+      "developer": "Douglas Félix",
+      "publisher": "Delyxar",
+      "languages": [
+        "Português (Brasil)"
+      ],
+      "icon": "https://raw.githubusercontent.com/Rokudaime007009/docedaesquina_v0.1.0_game/main/icon.jpg",
+      "changelog": [
+        {
+          "version": "Em breve",
+          "notes": "Página do jogo no ar. Lançamento em breve no Delyxar."
+        }
+      ]
+    },
+    {
+      "id": "chugpanic",
+      "name": "CHUGPANIC",
+      "visibility": "public",
+      "status": "coming-soon",
+      "repo": "Rokudaime007009/chugpanic_v0.1.0_game",
+      "version": "0.1.0",
+      "platforms": [
+        "pc",
+        "android"
+      ],
+      "description": "A tempestade de areia está chegando. Quem ficou com a última chave?\n\nExplore estações, abasteça a locomotiva e enfrente criaturas pelo caminho. Jogue sozinho ou em equipe de até seis pessoas. Antes de puxar a alavanca, conte seus amigos.",
+      "media": [
+        {
+          "type": "video",
+          "src": "https://raw.githubusercontent.com/Rokudaime007009/chugpanic_v0.1.0_game/main/chugpanic-video.mp4",
+          "poster": "https://raw.githubusercontent.com/Rokudaime007009/chugpanic_v0.1.0_game/main/chugpanic-capa.png"
+        },
+        {
+          "type": "image",
+          "src": "https://raw.githubusercontent.com/Rokudaime007009/chugpanic_v0.1.0_game/main/screenshots/chugpanic-1.png"
+        },
+        {
+          "type": "image",
+          "src": "https://raw.githubusercontent.com/Rokudaime007009/chugpanic_v0.1.0_game/main/screenshots/chugpanic-2.png"
+        },
+        {
+          "type": "image",
+          "src": "https://raw.githubusercontent.com/Rokudaime007009/chugpanic_v0.1.0_game/main/screenshots/chugpanic-3.png"
+        },
+        {
+          "type": "image",
+          "src": "https://raw.githubusercontent.com/Rokudaime007009/chugpanic_v0.1.0_game/main/screenshots/chugpanic-4.png"
+        },
+        {
+          "type": "image",
+          "src": "https://raw.githubusercontent.com/Rokudaime007009/chugpanic_v0.1.0_game/main/screenshots/chugpanic-5.png"
+        },
+        {
+          "type": "image",
+          "src": "https://raw.githubusercontent.com/Rokudaime007009/chugpanic_v0.1.0_game/main/screenshots/chugpanic-6.png"
+        }
+      ],
+      "videos": [
+        "https://raw.githubusercontent.com/Rokudaime007009/chugpanic_v0.1.0_game/main/chugpanic-video.mp4"
+      ],
+      "videoPoster": "https://raw.githubusercontent.com/Rokudaime007009/chugpanic_v0.1.0_game/main/chugpanic-capa.png",
+      "screenshots": [
+        "https://raw.githubusercontent.com/Rokudaime007009/chugpanic_v0.1.0_game/main/screenshots/chugpanic-1.png",
+        "https://raw.githubusercontent.com/Rokudaime007009/chugpanic_v0.1.0_game/main/screenshots/chugpanic-2.png",
+        "https://raw.githubusercontent.com/Rokudaime007009/chugpanic_v0.1.0_game/main/screenshots/chugpanic-3.png",
+        "https://raw.githubusercontent.com/Rokudaime007009/chugpanic_v0.1.0_game/main/screenshots/chugpanic-4.png",
+        "https://raw.githubusercontent.com/Rokudaime007009/chugpanic_v0.1.0_game/main/screenshots/chugpanic-5.png",
+        "https://raw.githubusercontent.com/Rokudaime007009/chugpanic_v0.1.0_game/main/screenshots/chugpanic-6.png"
+      ],
+      "tags": [
+        "Cooperativo",
+        "Sobrevivência",
+        "Aventura",
+        "Multiplayer",
+        "Ação"
+      ],
+      "price": 0,
+      "developer": "Douglas Félix",
+      "publisher": "Delyxar",
+      "languages": [
+        "Português (Brasil)"
+      ],
+      "icon": "https://raw.githubusercontent.com/Rokudaime007009/chugpanic_v0.1.0_game/main/chugpanic-capa.png",
+      "changelog": [
+        {
+          "version": "Em breve",
+          "notes": "Página do jogo no ar. Lançamento em breve no Delyxar."
+        }
+      ]
     }
   ],
   "launcher": {
