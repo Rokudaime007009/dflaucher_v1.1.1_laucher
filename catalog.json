@@ -482,17 +482,17 @@
   ],
   "launcher": {
     "version": "1.4.7",
-    "revision": 46,
-    "tag": "v1.4.7",
-    "apk": "https://github.com/Rokudaime007009/dflaucher_v1.1.1_laucher/releases/download/v1.4.7/delyxar-1.4.7.apk",
-    "apkSha256": "d86817002d8ab5a5898b15f27c99aced4060fcf72214a4c25242c6120980a4a4",
+    "revision": 47,
+    "tag": "v1.4.7-rev47",
+    "apk": "https://github.com/Rokudaime007009/dflaucher_v1.1.1_laucher/releases/download/v1.4.7-rev47/delyxar-1.4.7.apk",
+    "apkSha256": "1d77a19d5001b6f1e142728d64ca5b26e9a877b57a244ff85977c5efe6f24490",
     "apkSize": 3828661,
     "exe": "https://github.com/Rokudaime007009/dflaucher_v1.1.1_laucher/releases/download/v1.3.1/Delyxar-Instalador.exe",
     "exeSha256": "58419f179977d6ca76dc2bbca2735422146887dd23208cea1d9aa6a5258ed079",
     "exeSize": 104524872,
-    "update": "https://github.com/Rokudaime007009/dflaucher_v1.1.1_laucher/releases/download/v1.4.7/delyxar-update.zip",
-    "updateSha256": "6ed6e2324e9b7fc9d8d5634b559820e62a187a8351cf2f02fd3efa0ab9622a95",
-    "updateSize": 3372404,
+    "update": "https://github.com/Rokudaime007009/dflaucher_v1.1.1_laucher/releases/download/v1.4.7-rev47/delyxar-update.zip",
+    "updateSha256": "f4abafe07e83786f2e6b78856f37ee6afde9feb5681bd3fb3c46ae2c09e2074f",
+    "updateSize": 3372692,
     "displayVersion": "1.4.7",
     "changelog": [
       {
@@ -503,7 +503,8 @@
           "Bordinha verde no hover de tudo que é clicável no PC",
           "Ícones do Doce da Esquina e do CHUGPANIC",
           "Rodapé dos cartões alinhado na mesma linha",
-          "Atualiza mesmo sem mudar o número da versão"
+          "Atualiza mesmo sem mudar o número da versão",
+          "Conversa com identidade visual própria do Delyxar"
         ]
       }
     ]
