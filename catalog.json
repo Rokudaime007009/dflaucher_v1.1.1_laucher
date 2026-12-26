@@ -129,7 +129,9 @@
           "date": "2026-12-21",
           "notes": "- Primeira versão distribuída pelo launcher (payload para instalação)."
         }
-      ]
+      ],
+      "cloudSave": "shared",
+      "cloudSaveSlots": 4
     },
     {
       "id": "tideline",
@@ -228,7 +230,8 @@
           "notes": "- Estreia no Delyxar, só para PC, substituindo o FPS DF.\n- FPS tático 5x5 CT vs TR contra bots no Porto Norte: economia, loja, granadas, bombsites A e B, troca de lados e treino livre. Não é multiplayer online.\n- Flashbang e decoy saem da mão arremessados; a flash apaga a tela de branco com apito, e quem é flechado tapa o rosto enquanto o efeito sai.\n- C4 com explosão gigante e tremida de tela; escadas amarelas subíveis; inventário cai no chão ao morrer e troca de rifle é manual mirando e apertando E.\n- Menu de armas à direita que some sozinho (CT sem botão de C4) e menu de controles para trocar qualquer bind.",
           "version": "0.7.0"
         }
-      ]
+      ],
+      "cloudSave": "per-platform"
     },
     {
       "id": "doorbell-deadline",
@@ -325,7 +328,8 @@
           "date": "2026-12-23",
           "notes": "- Lançamento do DOORBELL DEADLINE no Delyxar, para PC e celular com crossplay.\n- Cooperativo de 1 a 2 jogadores: salas por código, solo e rede local no PC sem internet.\n- Arrumem a casa contra o relógio e conquistem as 3 estrelas."
         }
-      ]
+      ],
+      "cloudSave": "per-platform"
     },
     {
       "id": "doce-da-esquina",
@@ -401,7 +405,8 @@
           "version": "Em breve",
           "notes": "Página do jogo no ar. Lançamento em breve no Delyxar."
         }
-      ]
+      ],
+      "cloudSave": "per-platform"
     },
     {
       "id": "chugpanic",
@@ -477,24 +482,34 @@
           "version": "Em breve",
           "notes": "Página do jogo no ar. Lançamento em breve no Delyxar."
         }
-      ]
+      ],
+      "cloudSave": "per-platform"
     }
   ],
   "launcher": {
-    "version": "1.4.7",
-    "revision": 49,
-    "tag": "v1.4.7-rev49",
-    "apk": "https://github.com/Rokudaime007009/dflaucher_v1.1.1_laucher/releases/download/v1.4.7-rev49/delyxar-1.4.7.apk",
-    "apkSha256": "d428b63dec76f830a3fdef27198e5de65fd77184d4b5f2de340dda36a96d03ee",
-    "apkSize": 3828661,
+    "version": "1.4.8",
+    "revision": 50,
+    "tag": "v1.4.8",
+    "apk": "https://github.com/Rokudaime007009/dflaucher_v1.1.1_laucher/releases/download/v1.4.8/delyxar-1.4.8.apk",
+    "apkSha256": "9e6bc2c7524a44e089789ea6d60e3f9abf58d617a6b4d03f7d60c02bb761736e",
+    "apkSize": 3832757,
     "exe": "https://github.com/Rokudaime007009/dflaucher_v1.1.1_laucher/releases/download/v1.3.1/Delyxar-Instalador.exe",
     "exeSha256": "58419f179977d6ca76dc2bbca2735422146887dd23208cea1d9aa6a5258ed079",
     "exeSize": 104524872,
-    "update": "https://github.com/Rokudaime007009/dflaucher_v1.1.1_laucher/releases/download/v1.4.7-rev49/delyxar-update.zip",
-    "updateSha256": "3a5a86f3c667f200f37867a00bb411aba4a4c5c0eb1786b8267e996cc96851b4",
-    "updateSize": 3372850,
+    "update": "https://github.com/Rokudaime007009/dflaucher_v1.1.1_laucher/releases/download/v1.4.8/delyxar-update.zip",
+    "updateSha256": "2c755b1cec9febee7998cedc1aa74d675fdaf9b3ee2efdeacc73b6363d87d13e",
+    "updateSize": 3374855,
     "displayVersion": "1.4.7",
     "changelog": [
+      {
+        "version": "1.4.8",
+        "notes": [
+          "Save na nuvem: apagou o jogo ou o launcher, baixou de novo e logou, o save volta",
+          "My Little Plant Shop: mesmo save no PC e no celular, 4 slots separados na nuvem",
+          "Outros jogos: save separado por plataforma",
+          "Biblioteca: engrenagem do jogo ganhou Apagar saves"
+        ]
+      },
       {
         "version": "1.4.7",
         "notes": [
