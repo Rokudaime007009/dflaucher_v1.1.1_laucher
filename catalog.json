@@ -492,20 +492,29 @@
   }
  ],
  "launcher": {
-  "version": "1.4.8",
-  "revision": 51,
-  "tag": "v1.4.8-rev51",
-  "apk": "https://github.com/Rokudaime007009/dflaucher_v1.1.1_laucher/releases/download/v1.4.8-rev51/delyxar-1.4.8.apk",
-  "apkSha256": "de8799dd78b1c620fddb88a5801b1531235965cf91e51c72a6b73c217ce46695",
+  "version": "1.4.9",
+  "revision": 52,
+  "tag": "v1.4.9",
+  "apk": "https://github.com/Rokudaime007009/dflaucher_v1.1.1_laucher/releases/download/v1.4.9/delyxar-1.4.9.apk",
+  "apkSha256": "03bcaf0c317b7d91a2f8d087d9188593afcdc3978b17fc6519c1620e62a54161",
   "apkSize": 3832757,
   "exe": "https://github.com/Rokudaime007009/dflaucher_v1.1.1_laucher/releases/download/v1.3.1/Delyxar-Instalador.exe",
   "exeSha256": "58419f179977d6ca76dc2bbca2735422146887dd23208cea1d9aa6a5258ed079",
   "exeSize": 104524872,
-  "update": "https://github.com/Rokudaime007009/dflaucher_v1.1.1_laucher/releases/download/v1.4.8-rev51/delyxar-update.zip",
-  "updateSha256": "db962d265bb097f91a08c1e66cb29e07ff9a0d40b0631bb14e21c32af16f8b2d",
-  "updateSize": 3374871,
-  "displayVersion": "1.4.8",
+  "update": "https://github.com/Rokudaime007009/dflaucher_v1.1.1_laucher/releases/download/v1.4.9/delyxar-update.zip",
+  "updateSha256": "bba346a8aac33b7fe0b44bda31d5fc965322e2467b99d351da954d1c574585c9",
+  "updateSize": 3375861,
+  "displayVersion": "1.4.9",
   "changelog": [
+   {
+    "version": "1.4.9",
+    "notes": [
+     "Download dos jogos muito mais rápido no PC: partes em paralelo, igual Steam",
+     "Limpeza automática: pacote compactado, atualização passada e cache não acumulam mais",
+     "Celular: o APK baixado é apagado depois de instalado, fica só o aplicativo",
+     "Saves e dados do usuário nunca são apagados nessa limpeza"
+    ]
+   },
    {
     "version": "1.4.8",
     "notes": [
